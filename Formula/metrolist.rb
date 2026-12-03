@@ -3,20 +3,20 @@ class Metrolist < Formula
   homepage "https://github.com/MetrolistGroup/Metrolist"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/metrolist-desktop-macos-arm64-14.0.1.dmg",
+      url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/metrolist-desktop-macos-arm64-14.1.0.dmg",
           using: :nounzip
-      sha256 "1ffc14e691ce5bcb50d4a08d3aba6fba725458e4a07edb9125cbc08c7001ae29"
+      sha256 "add45f6e798421b6f91aa87a413fae4b836b287d4e4087982772a22bf2c88fc2"
     else
-      url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/metrolist-desktop-macos-x64-14.0.1.dmg",
+      url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/metrolist-desktop-macos-x64-14.1.0.dmg",
           using: :nounzip
-      sha256 "43fbb98130f23532c7217db4152f67eee257a543fc1926a5f27a70c9b49bbfba"
+      sha256 "3223fc39446538b9e481487edc646f5cf177482c42cdf19d34db97429fce7f7e"
     end
   elsif Hardware::CPU.arm?
-    url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/metrolist-desktop-linux-arm64-14.0.1.AppImage"
-    sha256 "521100e8ea7810a92fecb16a3b0ca6bb4c23beb93075ac365aee1159ce19d0ca"
+    url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/metrolist-desktop-linux-arm64-14.1.0.AppImage"
+    sha256 "65ac7b42a4d962d51929c0e1c7521a67b0606e75916da522fe717b16efa24d6b"
   else
-    url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.0.1/metrolist-desktop-linux-x64-14.0.1.AppImage"
-    sha256 "b3c363a95e391be4e26a52bf95ae07a69f59639cdc63edb1f34183c5ebca4230"
+    url "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/metrolist-desktop-linux-x64-14.1.0.AppImage"
+    sha256 "30c86547d7f1ae4aa168455ac9bb51a7d6aecab68ccd702b07a3725ec09af03d"
   end
   license "GPL-3.0-only"
 

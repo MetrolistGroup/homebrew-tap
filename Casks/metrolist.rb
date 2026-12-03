@@ -3,11 +3,11 @@ cask "metrolist" do
   os macos: "macos", linux: "linux"
   url_end = on_system_conditional macos: "dmg", linux: "AppImage"
 
-  version "14.0.1"
-  sha256 arm:          "1ffc14e691ce5bcb50d4a08d3aba6fba725458e4a07edb9125cbc08c7001ae29",
-         intel:        "43fbb98130f23532c7217db4152f67eee257a543fc1926a5f27a70c9b49bbfba",
-         arm64_linux:  "521100e8ea7810a92fecb16a3b0ca6bb4c23beb93075ac365aee1159ce19d0ca",
-         x86_64_linux: "b3c363a95e391be4e26a52bf95ae07a69f59639cdc63edb1f34183c5ebca4230"
+  version "14.1.0"
+  sha256 arm:          "add45f6e798421b6f91aa87a413fae4b836b287d4e4087982772a22bf2c88fc2",
+         intel:        "3223fc39446538b9e481487edc646f5cf177482c42cdf19d34db97429fce7f7e",
+         arm64_linux:  "65ac7b42a4d962d51929c0e1c7521a67b0606e75916da522fe717b16efa24d6b",
+         x86_64_linux: "30c86547d7f1ae4aa168455ac9bb51a7d6aecab68ccd702b07a3725ec09af03d"
 
   on_macos do
     depends_on macos: :sequoia
