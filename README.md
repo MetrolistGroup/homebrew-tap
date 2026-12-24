@@ -15,7 +15,7 @@ brew install --cask metrolistgroup/tap/metrolist
 brew install metrolistgroup/tap/metrolist
 ```
 
-The cask installs Metrolist.app on macOS. On Linux it installs the AppImage and an application menu entry. If `~/.local/share/applications/Metrolist.desktop` already exists, run `brew install --cask --force metrolistgroup/tap/metrolist` so Homebrew can replace it. The formula adds a `metrolist` command. On Linux it unpacks the release AppImage, so FUSE is not needed, and `brew info metrolistgroup/tap/metrolist` prints the command that links its desktop entry. On macOS the command launches the installed app.
+The cask installs Metrolist.app on macOS. On Linux it installs the AppImage and an application menu entry. If `~/.local/share/applications/com.metrolist.desktop.desktop` (`Metrolist.desktop` up to 14.2.0) already exists, run `brew install --cask --force metrolistgroup/tap/metrolist` so Homebrew can replace it. The formula adds a `metrolist` command. On Linux it unpacks the release AppImage, so FUSE is not needed, and `brew info metrolistgroup/tap/metrolist` prints the command that links its desktop entry. On macOS the command launches the installed app.
 
 Metrolist is not signed or notarized on macOS. If the first launch is blocked, verify the download and use Open Anyway in System Settings > Privacy & Security ([Apple's instructions](https://support.apple.com/en-us/102445)). Do not turn off Gatekeeper.
 

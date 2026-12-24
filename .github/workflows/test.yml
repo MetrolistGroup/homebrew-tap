@@ -35,7 +35,8 @@ jobs:
           else
             test -x "$HOME/Applications/Metrolist.AppImage"
             data_home="${HOMEBREW_XDG_DATA_HOME:-${XDG_DATA_HOME:-$HOME/.local/share}}"
-            test -f "$data_home/applications/Metrolist.desktop"
+            # Homebrew keeps the name of the entry inside the AppImage, which releases after 14.2.0 changed.
+            test -f "$data_home/applications/com.metrolist.desktop.desktop" || test -f "$data_home/applications/Metrolist.desktop"
           fi
 
   formula:

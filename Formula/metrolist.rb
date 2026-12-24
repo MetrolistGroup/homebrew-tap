@@ -47,6 +47,8 @@ class Metrolist < Formula
       chmod 0755, appimage
       # The AppImage runtime unpacks itself without FUSE.
       system "./#{appimage}", "--appimage-extract"
+      # Desktops match the window to the entry by app ID, which releases after 14.2.0 changed.
+      app_id = File.read(Dir["squashfs-root/*.desktop"].first)[/^StartupWMClass=(.+)$/, 1]
       libexec.install Dir["squashfs-root/*"]
       (bin/"metrolist").write <<~SH
         #!/bin/sh
@@ -60,7 +62,7 @@ class Metrolist < Formula
         Comment=YouTube Music client
         Exec=#{opt_bin}/metrolist %u
         Icon=#{opt_libexec}/Metrolist.png
-        StartupWMClass=Metrolist
+        StartupWMClass=#{app_id}
         Categories=AudioVideo;Audio;Player;
         MimeType=x-scheme-handler/metrolist;x-scheme-handler/metrolist-auth;
         Terminal=false
